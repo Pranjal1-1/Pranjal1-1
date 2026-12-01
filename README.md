@@ -1,16 +1,21 @@
-## Hi there 👋
+<img alt="Pranjal Pandey" src="assets/profile-cover.svg" width="1080">
 
-<!--
-**Pranjal1-1/Pranjal1-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# AI/ML engineer & product builder
 
-Here are some ideas to get you started:
+I build AI-powered products for everyday workflows. I’m interested in how AI can help people interpret information and make decisions they can explain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [EERS](https://github.com/Pranjal1-1/EERS)
+
+**Employee Excellence & Recognition System.** A TypeScript app in development for performance reviews and employee recognition. The design uses deterministic rules for KPI scores, AI for advisory insights, and human approval for awards.
+
+[Read the architecture](https://github.com/Pranjal1-1/EERS/blob/main/docs/ARCHITECTURE.md)
+
+### [Canva Cafe](https://github.com/Pranjal1-1/Canva_Cafe)
+
+A café website prototype with a menu and photo gallery, built with HTML, CSS, and JavaScript.
+
+## Private repositories
+
+`GramCred` `himachal-transit` `HIMGO_ONE` `HimGo_V3` `UrbanPulse-AI`
